@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Café do Código</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+      background: #f6f4ef;
+      color: #14181f;
+    }
+
+    header {
+      background: #14181f;
+      color: #f6f4ef;
+      padding: 48px 24px;
+      text-align: center;
+    }
+
+    header h1 {
+      margin: 0 0 8px;
+      font-size: 2.5rem;
+    }
+
+    header p {
+      margin: 0;
+      color: #c3c8d2;
+    }
+
+    main {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 32px 24px;
+    }
+
+    .cardapio {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 16px;
+      padding: 0;
+      list-style: none;
+    }
+
+    .item {
+      background: #ffffff;
+      border: 2px solid #ddd7cb;
+      border-radius: 12px;
+      padding: 20px;
+    }
+
+    .item h3 {
+      margin: 0 0 8px;
+    }
+
+    .preco {
+      color: #e8613c;
+      font-weight: 700;
+      font-size: 1.25rem;
+    }
+
+    .botao {
+      display: inline-block;
+      margin-top: 24px;
+      padding: 12px 24px;
+      background: #e8613c;
+      color: #ffffff;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    footer {
+      text-align: center;
+      padding: 24px;
+      color: #4a5160;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Café do Código</h1>
+    <p>O café favorito de quem programa</p>
+  </header>
+
+  <main>
+    <h2>Cardápio</h2>
+
+    <ul class="cardapio">
+      <li class="item">
+        <h3>Espresso</h3>
+        <p>Curto e direto, como um bom commit.</p>
+        <p class="preco">R$ 6,00</p>
+      </li>
+      <li class="item">
+        <h3>Cappuccino</h3>
+        <p>Camadas bem organizadas, como branches.</p>
+        <p class="preco">R$ 9,00</p>
+      </li>
+      <li class="item">
+        <h3>Pão de queijo</h3>
+        <p>Combina com qualquer merge.</p>
+        <p class="preco">R$ 5,00</p>
+      </li>
+    </ul>
+
+    <a class="botao" href="#">Fazer pedido</a>
+  </main>
+
+  <footer>
+    <p>Aberto de segunda a sexta, das 8h às 18h</p>
+  </footer>
+
+</body>
+</html>
